@@ -24,7 +24,7 @@ distancia, duración, propinas, pagos y calidad de datos.
 
 ## Estructura
 
-- `data/raw/`: archivos descargados sin modificar.
+- `data/raw/`: archivos descargados sin modificar. El parquet con los datos, y el csv de zone_lookup que relaciona los IDs de las zonas con sus nombres.  
 - `data/processed/`: datos derivados localmente.
 - `notebooks/`: análisis exploratorio.
 - `src/`: código reutilizable del pipeline.
